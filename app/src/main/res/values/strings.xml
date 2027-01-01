@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">يسمح بتنفيذ نقرة مساعدة عند طلب المستخدم داخل التطبيق المفتوح.</string>
+</resources>
